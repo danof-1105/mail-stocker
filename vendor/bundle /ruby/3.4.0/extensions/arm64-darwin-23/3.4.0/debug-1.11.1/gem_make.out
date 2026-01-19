@@ -1,0 +1,19 @@
+current directory: /Users/takeda/git/mail-stocker/vendor/bundle /ruby/3.4.0/gems/debug-1.11.1/ext/debug
+/Users/takeda/.rbenv/versions/3.4.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/takeda/git/mail-stocker/vendor/bundle /ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260119-38487-m1ujl sitelibdir\=./.gem.20260119-38487-m1ujl clean
+
+current directory: /Users/takeda/git/mail-stocker/vendor/bundle /ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260119-38487-m1ujl sitelibdir\=./.gem.20260119-38487-m1ujl
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/takeda/git/mail-stocker/vendor/bundle /ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260119-38487-m1ujl sitelibdir\=./.gem.20260119-38487-m1ujl install
+/usr/bin/install -c -m 0755 debug.bundle ./.gem.20260119-38487-m1ujl/debug
+
+current directory: /Users/takeda/git/mail-stocker/vendor/bundle /ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260119-38487-m1ujl sitelibdir\=./.gem.20260119-38487-m1ujl clean
